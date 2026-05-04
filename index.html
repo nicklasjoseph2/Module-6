@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- META VIEWPORT (MOBILE RESPONSIVE REQUIRED) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Final Project Topic Ideas</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ========================= */
+        /* BASE MOBILE STYLES       */
+        /* ========================= */
+
+        body {
+            background-image: url("images/background.jpg");
+            background-size: cover;
+            font-family: 'Roboto', Arial, sans-serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+        }
+
+        #header {
+            background-color: rgba(0,0,0,0.75);
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: rgba(0,0,0,0.85);
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            margin: 10px;
+            padding: 15px;
+            background-color: rgba(255,255,255,0.92);
+            border-radius: 12px;
+        }
+
+        .float-left {
+            width: 100%;
+            max-width: 300px;
+            display: block;
+            margin: 10px auto;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: rgba(0,0,0,0.85);
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* MOBILE-ONLY CONTENT (example) */
+        .mobile-only {
+            display: block;
+        }
+
+        .desktop-only {
+            display: none;
+        }
+
+        /* ========================= */
+        /* TABLET MEDIA QUERY       */
+        /* ========================= */
+        @media screen and (min-width: 600px) {
+
+            nav ul {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .section {
+                margin: 15px auto;
+                max-width: 700px;
+            }
+
+            .float-left {
+                float: left;
+                margin-right: 15px;
+            }
+        }
+
+        /* ========================= */
+        /* DESKTOP MEDIA QUERY      */
+        /* ========================= */
+        @media screen and (min-width: 900px) {
+
+            main {
+                max-width: 1000px;
+                margin: auto;
+            }
+
+            .section {
+                transition: transform 0.3s ease;
+            }
+
+            /* DYNAMIC PSEUDO-CLASS (REQUIRED) */
+            .section:hover {
+                transform: scale(1.02);
+            }
+
+            nav ul li a:hover {
+                color: yellow;
+            }
+
+            .mobile-only {
+                display: none;
+            }
+
+            .desktop-only {
+                display: block;
+                color: green;
+                font-weight: bold;
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <ul>
+        <li><a href="#finance">Finance</a></li>
+        <li><a href="#fitness">Fitness</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+    </ul>
+</nav>
+
+<!-- HEADER -->
+<div id="header">
+    <h1>Final Project Topic Ideas</h1>
+    <p>Created by: Nicklas Schultz</p>
+</div>
+
+<main>
+
+    <!-- MOBILE ONLY EXAMPLE -->
+    <div class="mobile-only">
+        <p>Viewing on mobile device</p>
+    </div>
+
+    <!-- DESKTOP ONLY EXAMPLE -->
+    <div class="desktop-only">
+        Viewing on desktop view
+    </div>
+
+    <!-- FINANCE -->
+    <div class="section" id="finance">
+        <h2>Idea #1: Personal Finance Tracker</h2>
+
+        <img src="images/finance.jpg" alt="Finance tracker" class="float-left">
+
+        <p style="color: darkblue;">
+            Track income, expenses, and savings goals easily.
+        </p>
+
+        <p><a href="https://www.investopedia.com/personal-finance-4427760" target="_blank">Learn more</a></p>
+        <p><a href="mailto:nicklas.schultz@email.com">Email Me</a></p>
+    </div>
+
+    <!-- FITNESS -->
+    <div class="section" id="fitness">
+        <h2>Idea #2: Fitness Planner</h2>
+
+        <img src="images/fitness.jpg" alt="Fitness planner" class="float-left">
+
+        <p>Build workout plans and track progress.</p>
+    </div>
+
+    <!-- RECIPES -->
+    <div class="section" id="recipes">
+        <h2>Idea #3: Recipe Organizer</h2>
+
+        <img src="images/recipes.jpg" alt="Recipe organizer" class="float-left">
+
+        <p>Store recipes and plan meals easily.</p>
+    </div>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Nicklas Schultz</p>
+</footer>
+
+</body>
+</html>
